@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Contacts">
+      <UniqueIdentifier>{c7233711-3b57-4db5-8c64-3514ba25a426}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Commands">
+      <UniqueIdentifier>{89cd7969-135b-4076-ae5d-932f48d141d6}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CommandFactory.cpp">
+      <Filter>Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="CommandDispatcher.cpp">
+      <Filter>Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="CommandExecutor.cpp">
+      <Filter>Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="TelephoneDirectoryApp.cpp" />
+    <ClCompile Include="ContactRepository.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="CommandDispatcher.h">
+      <Filter>Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="CommandFactory.h">
+      <Filter>Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="CommandType.h">
+      <Filter>Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="TelephoneDirectoryApp.h" />
+    <ClInclude Include="CommandExecutor.h">
+      <Filter>Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="ContactRepository.h" />
+  </ItemGroup>
+</Project>
